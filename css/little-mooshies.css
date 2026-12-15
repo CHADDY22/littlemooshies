@@ -418,6 +418,7 @@
 }
 
 .image-24 {
+  width: 100vw;
   position: static;
   inset: 0% 0% auto;
 }
