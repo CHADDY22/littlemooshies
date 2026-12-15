@@ -688,7 +688,7 @@
   transform-style: preserve-3d;
   position: absolute;
   inset: 16% -12% auto auto;
-  transform: rotateX(0)rotateY(-180deg)rotateZ(0);
+  transform: rotateX(0) rotateY(-180deg) rotateZ(0);
 }
 
 .image-36 {
